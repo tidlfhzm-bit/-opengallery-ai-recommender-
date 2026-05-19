@@ -1,0 +1,11 @@
+{
+  "buildCommand": "echo 'Static site - no build needed'",
+  "outputDirectory": ".",
+  "env": [
+    {
+      "key": "ANTHROPIC_API_KEY",
+      "value": "sk-your-api-key-here",
+      "type": "secret"
+    }
+  ]
+}
